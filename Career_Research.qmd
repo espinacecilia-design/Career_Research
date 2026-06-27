@@ -1,0 +1,126 @@
+---
+title: "Career Research Essay: Preparing for Careers in Omnichannel Retailing and E-Commerce"
+author: "Cecilia Espina"
+date: today
+format:
+  html:
+    toc: true
+    toc-depth: 4
+    toc-location: left
+    number-sections: true
+    code-link: true
+    code-tools: true
+    code-fold: true
+    code-overflow: wrap
+    embed-resources: true
+    theme: cosmo
+editor: visual
+execute:
+  freeze: auto
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE)
+```
+
+## Introduction
+
+Retail no longer lives in a single channel. A customer might discover a product on TikTok, check reviews on a brand's app, try it in a store, and finally buy it online from their couch and they expect every one of those touchpoints to feel like the same brand. This is the world of **omnichannel retailing**: the integration of e-commerce, digital merchandising, customer experience, and physical retail into one seamless system [^1]. As retailers continue to invest in this integration, the career opportunities behind the scenes have multiplied well beyond the traditional "store manager" path.
+
+[^1]: Omnichannel retailing refers to a unified, cross-channel approach to selling and serving customers, as distinct from "multichannel" retail, where channels operate independently of one another.
+
+For this assignment, I researched three real, current job postings connected to digital site merchandising and e-commerce coordination, the two career areas that most interest me. I analyzed each posting for required skills, tools, and qualifications, looked for patterns across all three, and connected what I found back to this course and the broader MSDM program.
+
+> Digital merchandising and e-commerce coordination roles sit at the intersection of marketing strategy, data analysis, and hands-on platform management, exactly the skill set this course is designed to build.
+
+## Summary of Job Postings
+
+::: panel-tabset
+## Ralph Lauren
+
+**Job Title:** Digital Site Merchandising Operations Assistant, RLE NA **Company:** Ralph Lauren **Source:** Indeed (job board listing) — [Digital Site Merchandising Operations Assistant, Wholesale — Ralph Lauren, New York, NY](https://www.indeed.com/viewjob?jk=9a8a995b2b71573a) *(posting has since closed on Indeed; full description still viewable at this link)*
+
+This role sits within Ralph Lauren's Digital Site Merchandising Operations team. Based on the posting, the position supports day-to-day execution of the brand's e-commerce site, things like product placement, on-site navigation, and ensuring the digital storefront accurately reflects current merchandise. The posting calls for a detail-oriented, data-driven person comfortable working cross-functionally with merchandising and technology teams.
+
+## Givenchy Beauty / LVMH
+
+**Job Title:** E-Commerce Coordinator **Company:** LVMH Fragrance Brands (Givenchy Beauty) **Source:** Indeed (job board listing) — [E-Commerce Coordinator — LVMH Fragrance Brands, New York, NY](https://www.glassdoor.com/job-listing/e-commerce-coordinator-lvmh-fragrance-brands-JV_IC1132348_KO0,22_KE23,44.htm?jl=1009942928624) *(posting has since closed; full description still viewable at this link)*
+
+This role supports the daily operations and growth of Givenchy Beauty's direct-to-consumer e-commerce business. It's a good example of a DTC-focused coordinator role at a luxury brand, where the coordinator is responsible for the health of the brand's own e-commerce site rather than a third-party marketplace.
+
+## Wishare Media Group
+
+**Job Title:** Marketing Operations Coordinator (Advertising) **Company:** Wishare Media Group **Source:** Indeed — [Marketing Operations Coordinator (Advertising) — Wishare Media Group, El Monte, CA](https://www.indeed.com/q-digital-merchandiser-l-los-angeles,-ca-jobs.html?vjk=8ebb5d879d3a5ab1)
+
+This role supports day-to-day marketing operations across content, paid ads, social media, and influencer projects for direct-to-consumer (DTC) brands. Unlike the other two postings, this is an execution and project-coordination role sitting between a marketing agency and its DTC retail clients, rather than a pure e-commerce or site-merchandising job. I included it because it's a real, currently-open early-career role, and retail marketing coordination is explicitly listed as an acceptable career area for this assignment. The posting calls for someone organized and detail-oriented, comfortable managing multiple projects using tools like Trello, Slack, and Google Drive.
+:::
+
+## Skills and Knowledge Required
+
+Looking across all three postings, a few clear patterns emerge, both in **technical/hard skills** and in **soft skills**.
+
+```{r tbl-skills}
+#| label: tbl-skills
+#| tbl-cap: "Common skills and tools across the three job postings"
+
+skills_df <- data.frame(
+  Category = c("E-commerce/Digital Platforms", "Analytics & Data", "Productivity & Project Tools",
+               "Merchandising/Catalog Knowledge", "Communication", "Cross-Functional Collaboration",
+               "Attention to Detail / QA"),
+  `Mentioned In` = c("Ralph Lauren, Givenchy Beauty", "All three postings",
+                      "All three postings (Excel/PowerPoint, Trello/Slack, Salesforce Commerce Cloud)",
+                      "Ralph Lauren, Givenchy Beauty", "All three postings",
+                      "All three postings", "All three postings"),
+  Type = c("Technical", "Technical", "Technical", "Technical/Domain",
+           "Soft Skill", "Soft Skill", "Soft Skill")
+)
+
+knitr::kable(skills_df)
+```
+
+As shown in @tbl-skills, every posting expects familiarity with e-commerce platforms and basic merchandising concepts, knowing how a digital storefront is structured, how products are categorized, and how site changes affect the customer journey. Analytics shows up directly in the Ralph Lauren and Fanatics postings, where being "data-driven" is explicitly listed as a qualification. Productivity tools like Excel and content management systems appear as a baseline expectation rather than a differentiator — almost assumed at this point.
+
+On the soft-skills side, all three postings stress communication and cross-functional collaboration. None of these coordinator roles work in isolation; they all sit between merchandising, marketing, technology, and sometimes brand or creative teams. Attention to detail is also repeated across all three, which makes sense, since a single wrong product price or broken link on a live e-commerce site is a visible, costly mistake.
+
+## Connection to This Course and the MSDM Program
+
+This course maps onto these job postings more directly than I expected going into the assignment. The Shopify store development module gave me hands-on experience with the exact kind of back end a digital merchandising or e-commerce coordinator would manage daily, product catalogs, collections, navigation, and checkout flow. The Google Analytics 4, Google Merchant Center, and Google Shopping Ads components directly build the "data-driven" qualification that both Ralph Lauren and Fanatics call out explicitly.
+
+The group consulting project for CPP Farm Store is probably the single best piece of evidence I could point to in an interview. That project required actual stakeholder analysis, a perceptual map, and recommendations grounded in retail strategy and customer experience, which is precisely what a digital merchandising coordinator does on a smaller, faster scale every day.
+
+Beyond this course, other MSDM classes round out the picture. Marketing analytics and data visualization courses build the comfort with numbers that these roles assume. Consumer behavior and customer journey coursework explain *why* certain merchandising or site changes matter, not just how to execute them. Business communication courses are directly relevant given how much of this job is reporting findings and coordinating across departments. And any consulting-style project in the program, like the Farm Store project, gives concrete proof that I can apply these concepts to a real business problem under a deadline.
+
+::: callout-tip
+## Why this matters for the resume
+
+Coordinator-level postings rarely require years of experience, but they consistently expect a portfolio of real, applied work. Course projects like the Shopify build and the Farm Store analysis are exactly the kind of evidence that fills that gap for an early-career candidate.
+:::
+
+## Personal Career Reflection
+
+Of the three career areas I researched, digital site merchandising and e-commerce coordination are the paths that interest me most. I like that these roles are concrete and visible, the work shows up directly on a live site that real customers interact with, while still requiring the strategic thinking behind *why* a product is positioned a certain way or why a promotion is structured a certain way.
+
+Honestly, my current skill level with tools like Google Analytics, Shopify, and Excel is still entry-level. I'm comfortable navigating these platforms and understand the core concepts, but I wouldn't call myself fluent yet. What this assignment made clear, though, is that this course is specifically designed to close that gap. The Shopify orientation work, the Google Analytics/Merchant Center modules, and the Farm Store consulting project all build toward exactly the qualifications these postings are asking for.
+
+My next steps for this semester are straightforward:
+
+1.  Finish building out my Shopify portfolio piece so I have a live, linkable example of a storefront I built and merchandised myself.
+2.  Add the CPP Farm Store project and the Shopify/GitHub Pages project to my LinkedIn and resume as concrete deliverables, not just course names.
+3.  Practice articulating the Farm Store project's findings (perceptual map, recommendations) in interview-style language, since that's the strongest proof point I currently have of applied retail strategy work.
+
+By the end of the program, I want to be able to point to a small but real portfolio, a Shopify build, an analytics project, and a consulting deliverable that maps directly onto what coordinator-level postings like these three are asking for.
+
+## References and Links {#references-and-links}
+
+1.  Ralph Lauren — *Digital Site Merchandising Operations Assistant, Wholesale*. Indeed. <https://www.indeed.com/viewjob?jk=9a8a995b2b71573a>
+2.  LVMH Fragrance Brands (Givenchy Beauty) — *E-Commerce Coordinator*. Glassdoor. <https://www.glassdoor.com/job-listing/e-commerce-coordinator-lvmh-fragrance-brands-JV_IC1132348_KO0,22_KE23,44.htm?jl=1009942928624>
+3.  Wishare Media Group — *Marketing Operations Coordinator (Advertising)*. Indeed. <https://www.indeed.com/q-digital-merchandiser-l-los-angeles,-ca-jobs.html?vjk=8ebb5d879d3a5ab1>
+
+::: callout-note
+Saved screenshots or PDFs of each posting should be included as separate files in your project submission folder, per the assignment instructions, since these listings may expire before grading.
+:::
+
+## Appendix
+
+- **GitHub Repository:** \[INSERT YOUR REPO LINK HERE\]
+- **GitHub Pages (Published Essay):** \[INSERT YOUR GITHUB PAGES LINK HERE\]
